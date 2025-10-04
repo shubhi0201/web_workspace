@@ -1,0 +1,5 @@
+package com.coforge.training.empsoft.dao;
+
+public class EmployeeDAO {
+
+}

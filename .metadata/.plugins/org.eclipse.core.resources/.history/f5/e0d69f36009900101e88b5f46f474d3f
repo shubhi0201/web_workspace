@@ -1,0 +1,13 @@
+package com.coforge.training.hibernatedemo;
+
+/**
+ * Hello world!
+ *
+ */
+public class EmployeeApp 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

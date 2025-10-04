@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<hibernate-mapping>
+  <class name="com.coforge.training.hibernatewebdemo.modelStudent" table="student">
+    <id name="id" column="rollno">
+      <generator class="identity"/>
+    </id>
+    <property name="name" column="name"/>
+    <property name="email" column="email"/>
+    <property name="password" column="password"/>
+    <property name="course" column="course"/>
+  </class>
+</hibernate-mapping>

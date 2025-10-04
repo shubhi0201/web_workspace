@@ -1,0 +1,33 @@
+package com.coforge.training.hibernatewebdemo.controller;
+
+
+/*
+* Each entity class in the hierarchy gets its own table.
+* The base class table holds the common fields.
+* Each subclass table holds only its specific fields, but shares the 
+* same primary key as the base table.
+* When querying a subclass, Hibernate performs a JOIN between the base table and 
+* the subclass table.
+* *
+* Inheritance Mapping Example using Banking Domain
+*  Base class Account and specialized subclasses like 
+*  SavingsAccount and CurrentAccount. 
+*  Hibernate lets you map this hierarchy to relational tables 
+*  using strategies such as SINGLE_TABLE, JOINED, or TABLE_PER_CLASS
+*/
+
+@Entity
+@Inheritance(strategy = InheritanceType.JOINED) 
+//You can also try SINGLE_TABLE or TABLE_PER_CLASS
+
+
+
+public class Account {
+	@Id
+	   @GeneratedValue(strategy = GenerationType.IDENTITY)
+	   private int id;
+
+	   private String accountNumber;
+	   private String holderName;
+	   private double balance;
+}

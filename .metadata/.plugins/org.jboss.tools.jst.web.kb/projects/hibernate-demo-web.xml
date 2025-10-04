@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kb-project>
+ <depends-on-projects>
+  <project name="hibernate-demo"/>
+ </depends-on-projects>
+ <used-by-projects/>
+ <paths>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3/jakarta.xml.bind-api-2.3.3.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/catalina.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/glassfish/jaxb/txw2/2.3.3/txw2-2.3.3.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/jsp-api.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-coyote-ffm.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/jakarta/activation/jakarta.activation-api/1.2.2/jakarta.activation-api-1.2.2.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/hibernate/orm/hibernate-core/6.5.2.Final/hibernate-core-6.5.2.Final.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/jasper.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/javax/activation/activation/1.1.1/activation-1.1.1.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/antlr/antlr/2.7.7/antlr-2.7.7.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-ja.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/jaspic-api.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-cs.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/jakartaee-migration-1.0.9-shaded.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/net/bytebuddy/byte-buddy/1.14.15/byte-buddy-1.14.15.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-fr.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/servlet-api.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-pt-BR.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/jboss/jandex/2.4.2.Final/jandex-2.4.2.Final.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-websocket.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-dbcp.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.1.1.Final/jboss-transaction-api_1.2_spec-1.1.1.Final.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/el-api.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/websocket-api.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/catalina-ha.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/catalina-tribes.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-ko.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-api.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/ecj-4.27.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-util-scan.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/javax/persistence/javax.persistence-api/2.2/javax.persistence-api-2.2.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/jasper-el.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/com/sun/istack/istack-commons-runtime/3.0.11/istack-commons-runtime-3.0.11.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/catalina-ssi.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.3/jaxb-runtime-2.3.3.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-ru.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/catalina-ant.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-de.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/jboss/logging/jboss-logging/3.5.0.Final/jboss-logging-3.5.0.Final.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-zh-CN.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/com/sun/activation/jakarta.activation/1.2.2/jakarta.activation-1.2.2.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/annotations-api.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/websocket-client-api.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/com/google/protobuf/protobuf-java/3.25.1/protobuf-java-3.25.1.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-util.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-coyote.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-jdbc.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/catalina-storeconfig.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/org/hibernate/hibernate-core/5.6.15.Final/hibernate-core-5.6.15.Final.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-i18n-es.jar"/>
+  <path value="C:/Users/Shubhangi.Tiwari/.m2/repository/junit/junit/3.8.1/junit-3.8.1.jar"/>
+  <path value="C:/apache-tomcat-10.1.46/lib/tomcat-jni.jar"/>
+ </paths>
+ <validation>
+  <core validator-id="jboss.cdi.core"/>
+  <el>
+   <linked-el length="14" name="%0" offset="386" path="%1"/>
+  </el>
+ </validation>
+ <aliases>
+  <alias path="/hibernate-demo-web/src/main/webapp/success.jsp" value="%1"/>
+  <alias path="studentName" value="%0"/>
+ </aliases>
+ <includes/>
+ <uris/>
+</kb-project>

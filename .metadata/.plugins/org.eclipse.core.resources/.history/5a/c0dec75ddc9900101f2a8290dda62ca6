@@ -1,0 +1,25 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+     <%@ page import="org.hibernate.Session,
+                 org.hibernate.SessionFactory,
+                 org.hibernate.boot.MetadataSources,
+                 org.hibernate.boot.registry.StandardServiceRegistry,
+                 org.hibernate.boot.registry.StandardServiceRegistryBuilder,
+                 jakarta.persistence.criteria.CriteriaBuilder,
+                 jakarta.persistence.criteria.CriteriaQuery,
+                 jakarta.persistence.criteria.Root,
+                 java.util.List,
+                 com.coforge.training.hibernatewebdemo.model.Employee" %>
+                 
+Employees List
+    
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+</body>
+</html>

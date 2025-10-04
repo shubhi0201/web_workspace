@@ -1,0 +1,15 @@
+package com.coforge.training.hibernatedemo.model;
+
+//Model class for employee entitty to save employee dertaios using Hibernate ORM tool
+public class Employee {
+	private int empId;
+	private String firstName;
+	private String lastName;
+	private double basic;
+	private String dept;
+	private String email;
+	
+	
+	
+	
+}

@@ -1,0 +1,5 @@
+package com.coforge.training.hibernateweb.model;
+
+public class Student {
+
+}

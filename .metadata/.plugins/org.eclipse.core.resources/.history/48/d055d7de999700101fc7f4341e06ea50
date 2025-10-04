@@ -1,0 +1,5 @@
+package com.coforge.training.empsoft.bean;
+
+public class employee {
+
+}

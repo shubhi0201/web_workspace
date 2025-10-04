@@ -1,0 +1,32 @@
+package com.coforge.training.hibernatewebdemo.dao;
+
+import org.hibernate.SessionFactory;
+
+public class Shoppingdao {
+	private static SessionFactory sessionFactory;
+
+    static {
+        StandardServiceRegistry registry = new StandardServiceRegistryBuilder()
+                .configure("hibernate.cfg.xml")
+                .build();
+        sessionFactory = new MetadataSources(registry)
+                .addAnnotatedClass(ShoppingCart.class)
+                .buildMetadata()
+                .buildSessionFactory();
+    }
+
+    public void save(ShoppingCart cart) {
+        try (Session session = sessionFactory.openSession()) {
+            Transaction tx = session.beginTransaction();
+            session.persist(cart);
+            tx.commit();
+        }
+    }
+
+    public List<ShoppingCart> getAll() {
+        try (Session session = sessionFactory.openSession()) {
+            return session.createQuery("from ShoppingCart", ShoppingCart.class).list();
+        }
+    }
+
+}

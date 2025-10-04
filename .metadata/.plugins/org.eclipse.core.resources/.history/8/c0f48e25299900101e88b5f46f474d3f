@@ -1,0 +1,10 @@
+package com.coforge.training.hibernateweb.model;
+/*
+ * This class represents a Student entity in the system using Hibernate ORM 
+ * with XML configuration.
+
+
+ */
+public class Student {
+
+}

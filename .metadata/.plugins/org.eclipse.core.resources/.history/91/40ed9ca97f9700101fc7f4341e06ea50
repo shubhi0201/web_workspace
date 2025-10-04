@@ -1,0 +1,6 @@
+package com.coforge.training.shopstop.bean;
+
+public class Customer {
+	private int num;
+
+}

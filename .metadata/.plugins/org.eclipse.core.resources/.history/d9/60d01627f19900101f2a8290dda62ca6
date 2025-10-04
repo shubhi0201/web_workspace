@@ -1,0 +1,17 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+     <%@ page import="java.util.List,
+    com.coforge.training.hibernatewebdemo.dao.Userdao,
+    com.coforge.training.hibernatewebdemo.model.User" %>
+    
+    
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Users Skills List</title>
+</head>
+<body>
+
+</body>
+</html>

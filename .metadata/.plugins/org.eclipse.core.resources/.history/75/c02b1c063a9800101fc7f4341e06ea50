@@ -1,0 +1,46 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+    <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Employee List</title>
+<link rel="stylesheet" href="style/employee.css">
+</head>
+<body>
+
+<h1>Employee Details</h1>
+
+<table>
+  <tr>
+    <th>Id</th>
+    <th>Name</th>
+    
+    <th>Email</th>
+    <th>Sex</th>
+    <th>Country</th>
+    <th>Edit</th>
+    <th>Delete</th>
+  </tr>
+
+  <c:forEach items="${elist}" var="u">
+    <tr>
+      <td>${u.getId()}</td>
+      <td>${u.getName()}</td>
+      
+      <td>${u.getEmail()}</td>
+      <td>${u.getSex()}</td>
+      <td>${u.getCountry()}</td>
+      
+      <td><a class="update-btn" href="UpdateEmployee.jsp?id=${u.getId()}">Update</a></td>
+<td><a class="delete-btn" href="DeleteEmployee.jsp?id=${u.getId()}">Delete</a></td>
+
+
+    </tr>
+  </c:forEach>
+</table>
+
+<a href="jsp/addUser.jsp" class="add-user-link">Add New User</a>
+</body>
+</html>

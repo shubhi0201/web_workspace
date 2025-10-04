@@ -1,0 +1,5 @@
+package com.coforge.training.hibernatewebdemo.dao;
+
+public class Shoppingdao {
+
+}

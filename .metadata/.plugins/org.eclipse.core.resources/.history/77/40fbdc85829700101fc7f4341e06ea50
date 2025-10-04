@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<style>
+	body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f8ffae, #43c6ac);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  width: 600px;
+  text-align: center;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #007bff;
+  font-size: 22px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #333;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 2px solid #ddd;
+}
+
+.result {
+  font-weight: bold;
+  color: #e74c3c;   /* red highlight */
+  font-size: 20px;
+  background: #fce4ec;
+  padding: 5px 12px;
+  border-radius: 6px;
+  margin-left: 6px;
+  display: inline-block;
+}
+	</style>
+<body>
+<div class="container">
+		<h1>Add New Product</h1>
+
+		<form action="productdetails.jsp" method="post">
+			<label for="pId">Product Id:</label> <input type="text" name="pId"
+				id="pId"> <label for="pName">Product Name:</label> <input
+				type="text" name="pName" id="pName"> <label for="price">Price:</label>
+			<input type="text" name="price" id="price"> <input
+				type="submit" value="Register a Product">
+		</form>
+	</div>
+</body>
+</html>

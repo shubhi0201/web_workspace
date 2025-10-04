@@ -1,0 +1,5 @@
+package com.coforge.training.hibernatewebdemo.controller;
+
+public class Account {
+
+}

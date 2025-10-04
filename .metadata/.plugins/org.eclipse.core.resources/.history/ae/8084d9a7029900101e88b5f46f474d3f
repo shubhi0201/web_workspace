@@ -1,0 +1,13 @@
+package com.coforge.training.hibernatedemo;
+
+/**
+ * Hibernate Demo Application to save Employee Objects using Hibernate ORM Tool 
+ *
+ */
+public class EmployeeApp 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

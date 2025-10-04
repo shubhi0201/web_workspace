@@ -1,0 +1,16 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cube of Numbers</title>
+</head>
+<body>
+
+<h1> Java bean Demo uding Standard Action Tags</h1>
+<h2>Cube of Number</h2>
+<!-- Cube c1 = bew Cube() -->
+<jsp:useBean id="cb1" scope="session" class=""></jsp:useBean>
+</body>
+</html>

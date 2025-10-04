@@ -1,0 +1,10 @@
+package com.coforge.training.hibernatedemo;
+
+public class StudentApp {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

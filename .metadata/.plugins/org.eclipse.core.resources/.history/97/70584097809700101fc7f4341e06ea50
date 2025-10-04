@@ -1,0 +1,16 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Java Bean Demo</title>
+</head>
+<body>
+<h1> Using Java Bean(Reusable Component) in JSP</h1>
+<hr>
+<jsp:useBean id="cb1" scope="session"
+		class="com.coforge.training.shopstop.bean.Customer"></jsp:useBean>
+	<jsp:setProperty property="num" name="cb1" value="2" /><!-- cb1.setNum(5) -->
+</body>
+</html>

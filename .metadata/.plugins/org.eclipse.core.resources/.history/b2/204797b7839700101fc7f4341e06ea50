@@ -1,0 +1,58 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<body>
+<div class="container">
+		<h1>Product Details</h1>
+		<hr>
+
+		<jsp:useBean id="p1" class="com.coforge.training.shopstop.bean.Product"></jsp:useBean>
+		<jsp:setProperty property="*" name="p1" />
+
+		<p>You have entered the following Product Details:</p>
+
+		<!-- Using Standard Action Tags -->
+		<div class="result-box">
+			<h2>
+				Using
+		<h2>Using &lt;jsp:getProperty &gt;Standard Action</h2>
+			<h3>
+				Product Id : <span class="value"><jsp:getProperty
+						property="pId" name="p1" /></span>
+			</h3>
+			<h3>
+				Product Name : <span class="value"><jsp:getProperty
+						property="pName" name="p1" /></span>
+			</h3>
+			<h3>
+				Product Price: <span class="value"><jsp:getProperty
+						property="price" name="p1" /></span>
+			</h3>
+		</div>
+
+		<hr>
+
+		<!-- Using EL -->
+		<h1>Access Java Bean Data using EL (Expression Language)</h1>
+		<div class="result-box">
+			<h2>Product Details</h2>
+			<h3>
+				Product Id : <span class="value">${p1.pId}</span>
+			</h3>
+			<h3>
+				Product Name : <span class="value">${p1.pName}</span>
+			</h3>
+			<h3>
+				Product Price: <span class="value">${p1.price}</span>
+			</h3>
+		</div>
+	</div>
+
+</body>
+</html>

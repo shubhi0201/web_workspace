@@ -1,0 +1,20 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+     <%@ page import="java.util.List,
+    com.coforge.training.hibernatewebdemo.dao.Studentdao,
+    com.coforge.training.hibernatewebdemo.model.Student" %>
+    <%
+    // Fetch all students from Hibernate DAO
+    Studentdao dao = new Studentdao();
+    List<Student> students = dao.getAll();
+%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+</body>
+</html>
